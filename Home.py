@@ -258,3 +258,84 @@ st.markdown(
     "</div>",
     unsafe_allow_html=True,
 )
+
+
+# ===========================================================================
+# MEET OUR TEAM
+# ===========================================================================
+st.markdown(
+    """
+    <style>
+    .team-section {
+        margin-top: 55px;
+        padding: 30px 10px;
+        text-align: center;
+    }
+    .team-heading {
+        font-size: 30px;
+        font-weight: 700;
+        margin-bottom: 8px;
+        color: inherit;
+    }
+    .team-subheading {
+        font-size: 14px;
+        color: #8b95a5;
+        margin-bottom: 28px;
+    }
+    .team-card {
+        background: rgba(120, 160, 210, 0.08);
+        border: 1px solid rgba(120, 160, 210, 0.20);
+        border-radius: 14px;
+        padding: 25px 10px;
+        text-align: center;
+        min-height: 115px;
+    }
+    .team-initial {
+        width: 48px;
+        height: 48px;
+        line-height: 48px;
+        border-radius: 50%;
+        margin: 0 auto 12px auto;
+        background: linear-gradient(135deg, #8ec5fc, #6b8cff);
+        color: #14233b;
+        font-size: 19px;
+        font-weight: 700;
+    }
+    .team-name {
+        font-size: 15px;
+        font-weight: 650;
+        color: inherit;
+    }
+    </style>
+
+    <div class="team-section">
+        <div class="team-heading">Meet Our Team</div>
+        <div class="team-subheading">
+            The people behind NIRDESH AI
+        </div>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
+
+team_members = [
+    ("TG", "Tezas Gaur"),   
+    ("SM", "Shiv Mishra"),
+    ("HJ", "Hitu Jain"),
+    ("TK", "Tania Kumari"),
+]
+
+team_columns = st.columns(4)
+
+for column, (initials, name) in zip(team_columns, team_members):
+    with column:
+        st.markdown(
+            f"""
+            <div class="team-card">
+                <div class="team-initial">{initials}</div>
+                <div class="team-name">{name}</div>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
+
