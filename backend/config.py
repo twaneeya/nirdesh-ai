@@ -49,10 +49,7 @@ GEMINI_TEMPERATURE: float = 0.1
 EVIDENCE_SIMILARITY_THRESHOLD: float = 0.92
 
 # OCR configuration
-TESSERACT_CMD: str = (
-    os.getenv("TESSERACT_CMD", "").strip()
-    or r"C:\Program Files\Tesseract-OCR\tesseract.exe"
-)
+TESSERACT_CMD: str = os.getenv("TESSERACT_CMD", "").strip()
 TESSDATA_PREFIX: str = os.getenv("TESSDATA_PREFIX", "").strip()
 OCR_LANGUAGES: str = os.getenv("OCR_LANGUAGES", "eng").strip() or "eng"
 OCR_DPI: int = _get_int_env("NIRDESH_OCR_DPI", 200)

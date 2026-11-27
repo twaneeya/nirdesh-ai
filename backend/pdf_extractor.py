@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import os
 import re
+import shutil
 import time
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -104,15 +105,20 @@ def _get_tesseract():
             "using: pip install -r requirements-backend.txt"
         ) from exc
 
-    executable = Path(config.TESSERACT_CMD)
+    configured_path = config.TESSERACT_CMD
 
-    if not executable.is_file():
+    if configured_path and Path(configured_path).is_file():
+        executable = str(Path(configured_path))
+    else:
+        executable = shutil.which(configured_path or "tesseract")
+
+    if not executable:
         raise AnalysisError(
             "Tesseract OCR was not found. Install Tesseract or configure "
             "TESSERACT_CMD in your environment."
         )
 
-    pytesseract.pytesseract.tesseract_cmd = str(executable)
+    pytesseract.pytesseract.tesseract_cmd = executable
 
     if config.TESSDATA_PREFIX:
         os.environ["TESSDATA_PREFIX"] = config.TESSDATA_PREFIX
