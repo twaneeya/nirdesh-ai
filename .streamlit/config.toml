@@ -1,0 +1,18 @@
+[theme]
+# ─── NIRDESH AI Colour Palette ────────────────────────────────────────────
+primaryColor             = "#087A50"   # Primary green — buttons, links, accents
+backgroundColor          = "#F7F9F7"   # Page background
+secondaryBackgroundColor = "#FFFFFF"   # Sidebar and card background
+textColor                = "#111111"   # Main text colour
+font                     = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+# Maximum file upload size in megabytes
+maxUploadSize = 10
+
+[browser]
+# Do not send usage stats to Streamlit
+gatherUsageStats = false

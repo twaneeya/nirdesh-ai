@@ -1,0 +1,312 @@
+/* ============================================================
+   NIRDESH AI — Custom Styles
+   Colour palette:
+     Primary green  : #087A50
+     Dark green     : #173D30
+     Background     : #F7F9F7
+     Cards          : #FFFFFF
+     Main text      : #111111
+     Secondary text : #64736A
+   ============================================================ */
+
+
+/* ─── Brand Header (Left-aligned) ─────────────────────────── */
+.brand-header {
+    text-align: left;
+    padding: 0.75rem 0 0.5rem 0;
+}
+
+.brand-name {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #087A50;
+    letter-spacing: 0.06em;
+    line-height: 1.15;
+}
+
+.brand-tagline {
+    font-size: 1rem;
+    color: #64736A;
+    margin-top: 0.35rem;
+    font-style: italic;
+}
+
+
+/* ─── Sidebar Brand & Backend Status ──────────────────────── */
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.25rem 0 0.75rem 0;
+    border-bottom: 1px solid #E5ECE8;
+    margin-bottom: 0.75rem;
+}
+
+.sidebar-brand-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.65rem;
+    height: 1.65rem;
+    background: #087A50;
+    color: #FFFFFF;
+    border-radius: 5px;
+    font-weight: 800;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+}
+
+.sidebar-brand-text {
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: #173D30;
+    letter-spacing: 0.05em;
+}
+
+.sidebar-status {
+    margin-top: 1.5rem;
+    padding: 0.55rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.78rem;
+    font-weight: 500;
+    border: 1px solid #E5ECE8;
+    background: #F7F9F7;
+    color: #64736A;
+}
+
+.sidebar-status-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    margin-right: 0.45rem;
+    vertical-align: middle;
+}
+
+
+/* ─── White Info Cards (replaces default blue st.info) ────── */
+.nirdesh-info-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE8E2;
+    border-left: 4px solid #087A50;
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    color: #111111;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 0.9rem;
+}
+
+.nirdesh-error-card {
+    background: #FEF2F2;
+    border: 1px solid #FECACA;
+    border-left: 4px solid #DC2626;
+    border-radius: 8px;
+    padding: 0.9rem 1.15rem;
+    color: #991B1B;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    margin-bottom: 0.9rem;
+}
+
+.nirdesh-warning-card {
+    background: #FFFBEB;
+    border: 1px solid #FDE68A;
+    border-left: 4px solid #D97706;
+    border-radius: 8px;
+    padding: 0.9rem 1.15rem;
+    color: #92400E;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    margin-bottom: 0.9rem;
+}
+
+
+/* ─── Info Card (right column on Home page) ───────────────── */
+.info-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE8E2;
+    border-left: 4px solid #087A50;
+    border-radius: 8px;
+    padding: 1.25rem 1.4rem;
+    color: #111111;
+    font-size: 0.88rem;
+    line-height: 1.75;
+}
+
+.info-card-title {
+    font-weight: 700;
+    color: #173D30;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.info-card ul {
+    margin: 0.25rem 0 0 1.1rem;
+    padding: 0;
+    color: #111111;
+}
+
+.info-card li {
+    margin-bottom: 0.3rem;
+}
+
+
+/* ─── How It Works — Equal-Height Step Cards ─────────────── */
+.step-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE8E2;
+    border-radius: 10px;
+    padding: 1.4rem 1.3rem;
+    text-align: left;
+    min-height: 175px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    box-sizing: border-box;
+}
+
+.step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.9rem;
+    height: 1.9rem;
+    background: #087A50;
+    color: #FFFFFF;
+    border-radius: 50%;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-bottom: 0.75rem;
+    flex-shrink: 0;
+}
+
+.step-title {
+    font-weight: 600;
+    color: #111111;
+    margin-bottom: 0.4rem;
+    font-size: 0.95rem;
+}
+
+.step-desc {
+    color: #64736A;
+    font-size: 0.85rem;
+    line-height: 1.55;
+}
+
+
+/* ─── Status & Eligibility Chips ──────────────────────────── */
+.status-chip {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+}
+
+
+/* ─── Notice Analysis Cards & Sections ────────────────────── */
+.notice-header-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE8E2;
+    border-left: 4px solid #087A50;
+    border-radius: 8px;
+    padding: 1.25rem 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.notice-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #111111;
+    margin: 0 0 0.3rem 0;
+}
+
+.notice-authority {
+    font-size: 0.92rem;
+    color: #64736A;
+    margin: 0;
+}
+
+.notice-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE8E2;
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.65rem;
+}
+
+.notice-section-header {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #173D30;
+    margin: 1.25rem 0 0.65rem 0;
+}
+
+
+/* ─── Supporting Excerpt Box ──────────────────────────────── */
+.excerpt-box {
+    background: #F7F9F7;
+    border-left: 3px solid #087A50;
+    padding: 0.75rem 1rem;
+    border-radius: 0 6px 6px 0;
+    font-size: 0.84rem;
+    color: #64736A;
+    line-height: 1.65;
+    font-style: italic;
+    margin-top: 0.35rem;
+}
+
+
+/* ─── Item Dividers ───────────────────────────────────────── */
+hr.item-divider {
+    border: none;
+    border-top: 1px solid #E8EFEB;
+    margin: 0.65rem 0;
+}
+
+
+/* ─── Summary Box ─────────────────────────────────────────── */
+.summary-box {
+    background: #FFFFFF;
+    border: 1px solid #DCE8E2;
+    border-left: 4px solid #087A50;
+    border-radius: 0 8px 8px 0;
+    padding: 1rem 1.25rem;
+    color: #111111;
+    font-size: 0.94rem;
+    line-height: 1.65;
+    margin-bottom: 1.25rem;
+}
+
+
+/* ─── Sample Data Warning Banner ─────────────────────────── */
+.sample-banner {
+    background: #FEF3C7;
+    border: 1px solid #F59E0B;
+    border-left: 4px solid #D97706;
+    border-radius: 6px;
+    padding: 0.65rem 1rem;
+    text-align: left;
+    font-weight: 700;
+    color: #92400E;
+    font-size: 0.86rem;
+    letter-spacing: 0.02em;
+    margin-bottom: 1rem;
+}
+
+
+/* ─── Disclaimer & Footer Note ────────────────────────────── */
+.disclaimer-card {
+    background: #FFFFFF;
+    border: 1px solid #E5ECE8;
+    border-radius: 8px;
+    padding: 0.85rem 1.1rem;
+    color: #64736A;
+    font-size: 0.82rem;
+    margin-top: 2rem;
+    text-align: left;
+}

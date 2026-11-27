@@ -1,0 +1,50 @@
+# ─── Virtual environment — never share this ───────────────────────────────
+.venv/
+venv/
+env/
+
+# ─── Environment variables — NEVER share this, it contains API keys ───────
+.env
+
+# ─── Streamlit secrets — NEVER share this ────────────────────────────────
+.streamlit/secrets.toml
+
+# ─── Python cache files — auto-generated, not needed ─────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ─── Database files — generated at runtime ───────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+nirdesh.db
+
+# ─── IDE and editor files ─────────────────────────────────────────────────
+.idea/
+.vscode/
+*.code-workspace
+
+# ─── Operating system files ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Distribution and packaging ───────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+
+# ─── Test results ─────────────────────────────────────────────────────────
+.coverage
+htmlcov/
+.pytest_cache/
+# Old backups — do not upload
+backend_old_27Nov/
+backend_interface_backup.py
+backend_interface_old.py
+data/
+.git/
+*.log
